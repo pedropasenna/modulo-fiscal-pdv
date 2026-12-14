@@ -1,0 +1,24 @@
+{
+  "name": "modulo-fiscal-pdv",
+  "version": "1.0.0",
+  "description": "Motor fiscal brasileiro em TypeScript (zero dependências) + schema PostgreSQL/Supabase: MEI, Simples Nacional (Anexos I-V + Fator R + segregação ST/Monofásico), Lucro Presumido (LC 224/2025), Lucro Real, Reforma Tributária IBS/CBS (LC 214/2025), DRE e comparador de regimes.",
+  "type": "module",
+  "scripts": {
+    "example": "node src/exemplo.ts"
+  },
+  "keywords": [
+    "fiscal",
+    "tributario",
+    "simples-nacional",
+    "lucro-presumido",
+    "lucro-real",
+    "reforma-tributaria",
+    "ibs-cbs",
+    "pdv",
+    "dre",
+    "typescript",
+    "postgresql"
+  ],
+  "author": "Pedro Senna",
+  "license": "MIT"
+}
